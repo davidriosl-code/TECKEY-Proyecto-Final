@@ -19,7 +19,7 @@ class AuthController extends Controller {
       if ($u && (int)($u['is_active']??1)===1 && password_verify($_POST['clave'] ?? '', $u['password'])) {
         RateLimiter::clear('login_ip',$ip);
         session_regenerate_id(true);
-        $_SESSION = ['uid' => $u['id'], 'rol' => $u['role'], 'nombre' => $u['name'], 'professor_id' => $u['professor_id']];
+        $_SESSION = ['uid' => $u['id'], 'rol' => $u['role'], 'nombre' => $u['name'], 'professor_id' => $u['professor_id'], 'csrf' => bin2hex(random_bytes(32))];
         $this->redirect($u['role'] == 'admin' ? 'dashboard' : 'docente');
       }
       RateLimiter::hit('login_ip',$ip);
