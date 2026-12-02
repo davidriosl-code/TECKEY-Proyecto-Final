@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+deploy/env.vps
+hardware/firmware/teckey_esp32/config.h
+hardware/servidor_prueba/config.php
+hardware/servidor_prueba/data/
+vendor/
+*.log
+*.pem
+*.key
