@@ -1,0 +1,92 @@
+/* ============================================================
+   TECKEY Design System — Variables & Base
+   Archivo centralizado de tokens. Todos los colores, radios,
+   sombras y tipografía se definen aquí.
+   ============================================================ */
+
+:root {
+  /* ── Core Palette ── */
+  --navy:         #0B2545;
+  --navy-2:       #0F2E52;
+  --blue:         #1D5FA8;
+  --blue-soft:    #E8F0FA;
+
+  /* ── Surfaces ── */
+  --bg:           #F3F6FB;
+  --surface:      #FFFFFF;
+  --border:       #E3E8EF;
+  --input-border: #D5DEEA;
+  --input-bg:     #F7F9FC;
+
+  /* ── Text ── */
+  --text:         #0B2545;
+  --muted:        #4A5B73;
+
+  /* ── Semantic ── */
+  --ok:           #1E8E5A;
+  --ok-bg:        #E3F4EB;
+  --ok-text:      #14633F;
+  --danger:       #C0392B;
+  --danger-bg:    #FBE7E4;
+  --danger-text:  #962D22;
+  --warn:         #C98A00;
+  --warn-bg:      #FBF0D5;
+  --warn-text:    #7A5600;
+
+  /* ── Legacy aliases (usadas en JS inline styles) ── */
+  --ink:    var(--navy);
+  --ink2:   var(--navy-2);
+  --bad:    var(--danger);
+  --line:   var(--border);
+  --card:   var(--surface);
+  --tx:     var(--text);
+  --mute:   var(--muted);
+
+  /* ── Radii ── */
+  --r-sm:    8px;
+  --r-md:    14px;
+  --r-card:  20px;
+  --r-lg:    32px;
+  --r-pill:  999px;
+
+  /* ── Shadows ── */
+  --sh-card:  0 2px 10px rgba(11,37,69,.05);
+  --sh-hover: 0 8px 24px rgba(11,37,69,.12);
+  --sh-btn:   0 10px 22px rgba(11,37,69,.25);
+  --sh-modal: 0 24px 64px rgba(11,37,69,.18);
+
+  /* ── Typography ── */
+  --font:       'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-title: 'Montserrat', var(--font);
+}
+
+/* ── Reset & Base ── */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 { font-family: var(--font-title); }
+img { max-width: 100%; height: auto; }
+
+:focus-visible {
+  outline: 3px solid rgba(29,95,168,.4);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
