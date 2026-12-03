@@ -9,3 +9,6 @@ vendor/
 *.log
 *.pem
 *.key
+
+!/public/js/vendor/
+!/public/js/vendor/xlsx.full.min.js
